@@ -63,3 +63,17 @@ date: 2026-12-20
 - 실습 안내와 기록 정리는 봇이 했고, 가입, 모듈 추가, 입력, 실행은 직접 했다.
 - 피드백: 입력 칸을 누를 때 뜨는 `General functions` 팝업은 함수를 골라 넣는 기능이라, 그냥 글자를 적을 때는 팝업 바깥을 한 번 눌러 닫으면 입력하기 쉽다.
 - 다음 실습 안내: 폰에서는 가로 화면이나 크롬으로 열어 보고, 가능하면 PC 화면도 함께 안내한다. 메뉴 순서는 폰 화면 기준으로 먼저 확인한다.
+
+## 실습 캡처
+
+![[학습-자동화-08-왼쪽메뉴-무료요금제.jpg]]
+Make 왼쪽 메뉴와 My Plan의 Subscription이 Free인 화면
+
+![[학습-자동화-08-Tools-모듈-목록.jpg]]
+앱 목록에서 Tools를 검색해 찾은 화면
+
+![[학습-자동화-08-Set-variable-설정.jpg]]
+Tools의 Set variable 설정 창(Variable name, Variable value)
+
+![[학습-자동화-08-실행결과-Input-Output.jpg]]
+실행 결과: 1 operation · 1 credit, Input의 test·성공과 Output의 test: 성공
